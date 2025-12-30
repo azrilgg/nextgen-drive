@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "name": "Tesla Model S Plaid",
+        "type": "Electric Sport",
+        "image": "https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=2070&auto=format&fit=crop",
+        "price": 189,
+        "rating": 4.9,
+        "transmission": "Auto",
+        "fuel": "EV",
+        "specs": {
+            "hp": 1020,
+            "seats": 5,
+            "luggage": 2
+        },
+        "available": true
+    },
+    {
+        "id": 2,
+        "name": "Porsche Taycan",
+        "type": "Luxury EV",
+        "image": "https://images.unsplash.com/photo-1614200179396-2bdb77ebf81b?q=80&w=2592&auto=format&fit=crop",
+        "price": 245,
+        "rating": 5.0,
+        "transmission": "Auto",
+        "fuel": "EV",
+        "specs": {
+            "hp": 750,
+            "seats": 4,
+            "luggage": 2
+        },
+        "available": false
+    },
+    {
+        "id": 3,
+        "name": "Range Rover Autobiography",
+        "type": "Luxury SUV",
+        "image": "https://images.unsplash.com/photo-1606611013016-969c1cead2ed?q=80&w=2670&auto=format&fit=crop",
+        "price": 320,
+        "rating": 4.8,
+        "transmission": "Auto",
+        "fuel": "Hybrid",
+        "specs": {
+            "hp": 523,
+            "seats": 7,
+            "luggage": 4
+        },
+        "available": true
+    },
+    {
+        "id": 4,
+        "name": "Mercedes AMG GT",
+        "type": "Super Sport",
+        "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=2070&auto=format&fit=crop",
+        "price": 450,
+        "rating": 4.9,
+        "transmission": "Auto",
+        "fuel": "Gas",
+        "specs": {
+            "hp": 577,
+            "seats": 2,
+            "luggage": 1
+        },
+        "available": true
+    },
+    {
+        "id": 5,
+        "name": "BMW i8 Roadster",
+        "type": "Hybrid Sport",
+        "image": "https://images.unsplash.com/photo-1556189250-72ba954e9664?q=80&w=2069&auto=format&fit=crop",
+        "price": 280,
+        "rating": 4.7,
+        "transmission": "Auto",
+        "fuel": "Hybrid",
+        "specs": {
+            "hp": 369,
+            "seats": 2,
+            "luggage": 1
+        },
+        "available": true
+    },
+    {
+        "id": 6,
+        "name": "Audi RS e-tron GT",
+        "type": "Electric Performance",
+        "image": "https://images.unsplash.com/photo-1629891325458-326438472956?q=80&w=2070&auto=format&fit=crop",
+        "price": 230,
+        "rating": 4.8,
+        "transmission": "Auto",
+        "fuel": "EV",
+        "specs": {
+            "hp": 637,
+            "seats": 5,
+            "luggage": 2
+        },
+        "available": true
+    },
+    {
+        "id": 7,
+        "name": "Lucid Air Dream Edition",
+        "type": "Electric Luxury",
+        "image": "https://images.unsplash.com/photo-1647424652203-435427ce3350?q=80&w=2070&auto=format&fit=crop",
+        "price": 300,
+        "rating": 4.9,
+        "transmission": "Auto",
+        "fuel": "EV",
+        "specs": {
+            "hp": 1111,
+            "seats": 5,
+            "luggage": 3
+        },
+        "available": true
+    },
+    {
+        "id": 8,
+        "name": "Ford Mustang Mach-E",
+        "type": "Electric SUV",
+        "image": "https://images.unsplash.com/photo-1626543781295-813d1154563a?q=80&w=2070&auto=format&fit=crop",
+        "price": 140,
+        "rating": 4.6,
+        "transmission": "Auto",
+        "fuel": "EV",
+        "specs": {
+            "hp": 480,
+            "seats": 5,
+            "luggage": 4
+        },
+        "available": true
+    },
+    {
+        "id": 9,
+        "name": "Lamborghini Urus",
+        "type": "Super SUV",
+        "image": "https://images.unsplash.com/photo-1621135802920-133df287f89c?q=80&w=2070&auto=format&fit=crop",
+        "price": 950,
+        "rating": 5.0,
+        "transmission": "Auto",
+        "fuel": "Gas",
+        "specs": {
+            "hp": 641,
+            "seats": 5,
+            "luggage": 3
+        },
+        "available": false
+    },
+    {
+        "id": 10,
+        "name": "Rivian R1T",
+        "type": "Electric Adventure",
+        "image": "https://images.unsplash.com/photo-1655208459197-e727937ce74c?q=80&w=2067&auto=format&fit=crop",
+        "price": 190,
+        "rating": 4.8,
+        "transmission": "Auto",
+        "fuel": "EV",
+        "specs": {
+            "hp": 835,
+            "seats": 5,
+            "luggage": 5
+        },
+        "available": true
+    }
+]
